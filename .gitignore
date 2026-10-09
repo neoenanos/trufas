@@ -2,3 +2,5 @@ build/*
 chapters/s
 .env
 *.log
+node_modules/
+elevenlabs/.env.local
