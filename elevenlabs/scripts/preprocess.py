@@ -15,7 +15,7 @@ def clean_plain(text):
     text = re.sub(r'\n\s*\n\s*\n+', '\n\n', text)
     return text.strip()
 
-def smart_split(text, max_chars=5000, overlap=0):
+def smart_split(text, max_chars=10000, overlap=0):
     """
     Split text into chunks of ~max_chars, splitting at punctuation
     for natural breaks.
@@ -80,7 +80,7 @@ def main():
     clean_output.write_text(text, encoding='utf-8')
     
     # Split into chunks
-    chunks = smart_split(text, max_chars=5000, overlap=0)
+    chunks = smart_split(text, max_chars=10000, overlap=0)
     # Drop stale chunks from a previous split so they don't get synthesized
     for stale in chunks_dir.glob("chunk_*.txt"):
         stale.unlink()

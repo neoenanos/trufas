@@ -5,7 +5,7 @@ const { ElevenLabsClient } = require("@elevenlabs/elevenlabs-js");
 
 const VOICE_ID = "mBrSC05W3bF5MPTogCbG";
 const MODEL_ID = "eleven_multilingual_v2";
-const AUDIO_DIR = "./elevenlabs/out";
+const AUDIO_DIR = "./elevenlabs/processed/audio/2";
 const CHUNKS_DIR = "./elevenlabs/processed/trufas_split";
 const ENV_PATH = "./elevenlabs/.env.local";
 

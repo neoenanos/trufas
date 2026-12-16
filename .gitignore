@@ -4,3 +4,6 @@ chapters/s
 *.log
 node_modules/
 elevenlabs/.env.local
+*.mp3
+elevenlabs/processed/trufas_split
+__pycache__

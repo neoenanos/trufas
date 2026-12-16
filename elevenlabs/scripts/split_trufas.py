@@ -2,7 +2,7 @@
 import re
 import os
 
-def smart_split(text, max_chars=5000, overlap=200):
+def smart_split(text, max_chars=10000, overlap=200):
     """
     Split text into chunks of ~max_chars, splitting at punctuation
     for natural breaks. Add overlap if chunk > max_chars and context needed.

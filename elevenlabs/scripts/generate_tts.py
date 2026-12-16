@@ -13,7 +13,7 @@ except ImportError:
 
 VOICE_ID = "mBrSC05W3bF5MPTogCbG"
 MODEL_ID = "eleven_multilingual_v2"
-AUDIO_DIR = Path("/media/martincito/freedom/neoenanos/trufas/elevenlabs/out")
+AUDIO_DIR = Path("/media/martincito/freedom/neoenanos/trufas/elevenlabs/processed/audio/2")
 CHUNKS_DIR = Path("/media/martincito/freedom/neoenanos/trufas/elevenlabs/processed/trufas_split")
 ENV_PATH = Path("/media/martincito/freedom/neoenanos/trufas/elevenlabs/.env.local")
 
